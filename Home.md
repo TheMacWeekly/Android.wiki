@@ -1,1 +1,3 @@
 This Wiki will be used to document and record updates surrounding The Mac Weekly's Android version.
+
+If you're a new developer, a good place to start learning about the app is over at the [Resources](https://github.com/TheMacWeekly/Android/wiki/Resources) page. Although you should get introduced to the project in part by the current lead dev, these resources will be invaluable especially if you are new to Android/Firebase development or Git.
