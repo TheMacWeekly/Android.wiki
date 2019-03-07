@@ -1,0 +1,1 @@
+This Wiki will be used to document and record updates surrounding The Mac Weekly's Android version.
