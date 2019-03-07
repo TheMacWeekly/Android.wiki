@@ -1,0 +1,1 @@
+In order to use existing packages and build our project, we use Gradle. Gradle handles the heavy lifting of adding packages to our project.
